@@ -45,3 +45,5 @@ except FileNotFoundError:
 
 for rec in records[:10]:  # Displaying only first 10 records as a sample
     print(rec)
+
+print("Full Name: Abdullahi Salami\n")  # Full name always visible as requested 
