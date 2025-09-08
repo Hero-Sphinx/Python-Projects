@@ -41,3 +41,7 @@ except FileNotFoundError:
     print(f"Error: Dataset file not found at {dataset_file}")
     exit(1)
 
+# --- Looping through the data structure and outputting records ---
+
+for rec in records[:10]:  # Displaying only first 10 records as a sample
+    print(rec)
