@@ -55,6 +55,15 @@ class DataManager:
         except IndexError:
             print(f"Program by {PROGRAMMER_NAME}: Error - Invalid index {index}")
 
+    def sort_records(self, key_name: str):
+        """Sort records in memory by a given attribute (column)."""
+        try:
+            self.records = sorted(self.records, key=lambda r: getattr(r, key_name))
+            print(f"Program by {PROGRAMMER_NAME}: Records sorted by '{key_name}'")
+        except AttributeError:
+            print(f"Program by {PROGRAMMER_NAME}: Error - Invalid attribute '{key_name}'")
+
+
     def get_record(self, index: int) -> Record:
         """Return a single record by index."""
         try:
