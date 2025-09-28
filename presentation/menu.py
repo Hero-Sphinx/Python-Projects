@@ -3,6 +3,9 @@
 # Author: Abdullahi Salami
 # Lab Section: CST8002_030
 
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) 
 from business.data_manager import DataManager
 from model.record import Record
 
@@ -19,7 +22,8 @@ def display_menu():
     print("4. Delete Record")
     print("5. Reload from CSV")
     print("6. Save to CSV")
-    print("7. Exit")
+    print("7. Sort Records")
+    print("8. Exit")
 
 def main():
     manager = DataManager()
@@ -81,10 +85,14 @@ def main():
         elif choice == '6':
             manager.save_to_csv()
         elif choice == '7':
+            print("Available fields to sort by: transect_number, transect_name, year, species_code, total_bird_count, total_transect_distance_surveyed_km")
+            attr = input("Enter field name to sort by: ").strip()
+            manager.sort_records_by(attr)
+        elif choice == '8':
             print(f"Program by {PROGRAMMER_NAME}: Exiting program.")
             break
         else:
-            print(f"Program by {PROGRAMMER_NAME}: Invalid choice. Please enter 1-7.")
+            print(f"Program by {PROGRAMMER_NAME}: Invalid choice. Please enter 1-8.") 
 
 if __name__ == "__main__":
     main()
