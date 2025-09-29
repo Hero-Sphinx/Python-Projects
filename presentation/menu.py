@@ -87,7 +87,8 @@ def main():
         elif choice == '7':
             print("Available fields to sort by: transect_number, transect_name, year, species_code, total_bird_count, total_transect_distance_surveyed_km")
             attr = input("Enter field name to sort by: ").strip()
-            manager.sort_records_by(attr)
+            manager.sort_records(attr)
+            manager.display_records() 
         elif choice == '8':
             print(f"Program by {PROGRAMMER_NAME}: Exiting program.")
             break

@@ -120,5 +120,4 @@ if __name__ == "__main__":
     manager.display_records()
 
     # 6️⃣ Save all records to a new CSV
-    manager.save_to_csv()
-
+    manager.save_to_csv() 
