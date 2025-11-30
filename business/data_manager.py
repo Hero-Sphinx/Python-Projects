@@ -4,6 +4,8 @@
 # Lab Section: CST8002_030
 
 from typing import List 
+import sys, os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from model.record import Record
 from persistence.file_io import FileIO
 

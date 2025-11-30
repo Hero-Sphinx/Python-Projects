@@ -1,0 +1,5 @@
+transect_number,transect_name,year,species_code,total_bird_count,total_transect_distance_surveyed_km
+1,UPDATED TRANSECT,1999,UPDT,999,400.0
+1,WCT TRANSECT,1994,CORM,14,349.0
+1,WCT TRANSECT,1994,LOON,132,349.0
+999,TEST TRANSECT,2025,TEST,123,50.0

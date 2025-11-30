@@ -5,6 +5,8 @@
 
 import csv
 import uuid
+import sys, os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from model.record import Record
 from typing import List
 
