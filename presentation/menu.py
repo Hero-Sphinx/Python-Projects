@@ -5,6 +5,8 @@
 
 import sys
 import os
+
+from persistence.file_io import ChartView
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) 
 from business.data_manager import DataManager
 from model.record import Record
@@ -23,7 +25,8 @@ def display_menu():
     print("5. Reload from CSV")
     print("6. Save to CSV")
     print("7. Sort Records")
-    print("8. Exit")
+    print("8. Show Species Bar Chart")
+    print("9. Exit")
 
 def main():
     manager = DataManager()
@@ -88,12 +91,13 @@ def main():
             print("Available fields to sort by: transect_number, transect_name, year, species_code, total_bird_count, total_transect_distance_surveyed_km")
             attr = input("Enter field name to sort by: ").strip()
             manager.sort_records(attr)
-            manager.display_records() 
+            manager.display_records()   
         elif choice == '8':
+            ChartView.plot_species_counts(manager.records)
+        elif choice == '9':
             print(f"Program by {PROGRAMMER_NAME}: Exiting program.")
             break
         else:
-            print(f"Program by {PROGRAMMER_NAME}: Invalid choice. Please enter 1-8.") 
-
+            print(f"Program by {PROGRAMMER_NAME}: Invalid choice. Please enter 1-9.") 
 if __name__ == "__main__":
     main()
