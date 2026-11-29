@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# CSV files written by "Save to CSV" (random names); the source dataset stays tracked
+records_*.csv
+
+# Editor / OS
+.DS_Store
+Thumbs.db
